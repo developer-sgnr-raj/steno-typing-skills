@@ -1,8 +1,8 @@
 {
   "status": "UPDATE_AVAILABLE",
-  "latest_version": "2.1.1",
+  "latest_version": "2.1.2",
   "force_update": false,
-  "download_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.1/Steno.jar",
+  "download_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.2/Steno.jar",
   "installer_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.1/Steno_Typing_Skills_Setup_v2.1.1.exe",
-  "notes": "Steno Typing Skills v2.1.1\n- Automatic In-App Update verification build\n- Fast Mangal (Remington Gail & Inscript) typing + Halant/Nukta/Alt-codes\n- Fast cache-first loading for large PDF, Audio & DOCX collections\n- Apostrophe & Email copy-paste accuracy fixes\n- True Borderless Full Screen mode"
+  "notes": "Steno Typing Skills v2.1.2\n- Copy Protection: Passage content cannot be copied (Ctrl+C / Ctrl+X / Drag blocked)\n- Custom Matter Edit & Paste: Users can edit text or clear & paste new content in all 4 modules\n- Fixed Hindi Typing preview box so custom text editing & email sanitization work seamlessly\n- Fast Mangal (Remington Gail & Inscript), Borderless Full Screen & Cache-first loading"
 }
