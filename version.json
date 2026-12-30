@@ -1,8 +1,8 @@
 {
   "status": "UPDATE_AVAILABLE",
-  "latest_version": "2.1.2",
+  "latest_version": "2.1.4",
   "force_update": false,
-  "download_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.2/Steno.jar",
+  "download_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.4/Steno.jar",
   "installer_url": "https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.1/Steno_Typing_Skills_Setup_v2.1.1.exe",
-  "notes": "Steno Typing Skills v2.1.2\n- Copy Protection: Passage content cannot be copied (Ctrl+C / Ctrl+X / Drag blocked)\n- Custom Matter Edit & Paste: Users can edit text or clear & paste new content in all 4 modules\n- Fixed Hindi Typing preview box so custom text editing & email sanitization work seamlessly\n- Fast Mangal (Remington Gail & Inscript), Borderless Full Screen & Cache-first loading"
+  "notes": "Steno Typing Skills v2.1.4\n- New SG Brand Logo across EXE, Windows Taskbar (Open & Minimized), Full Screen & Header\n- Free Trial Limit: First 3 exercises unlocked per list; remaining marked in RED [LOCKED]\n- Copy Protection on passages + Edit & Custom Paste support in all 4 modules\n- Fixed Hindi Typing preview box, email sanitization & Mangal speed"
 }
