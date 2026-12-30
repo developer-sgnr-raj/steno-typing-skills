@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steno Typing Skills v2.1.1 — Official Download & Activation | Chouhan Sir</title>
+  <title>Steno Typing Skills v2.1.2 — Official Download & Activation | Chouhan Sir</title>
   <meta name="description" content="Download Steno Typing Skills Software by Ramesh Chouhan Sir (Sriganganagar). Hindi & English Typing + Steno Transcription for RHC, SSC, District Court & CPCT." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -781,6 +781,106 @@
       text-decoration: underline;
     }
 
+    /* Latest Release Notes Card */
+    .release-notes-section {
+      margin: 0 0 46px;
+    }
+
+    .release-notes-card {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.78));
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 20px;
+      padding: 24px 26px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+    }
+
+    .release-notes-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .release-notes-head h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #f8fafc;
+    }
+
+    .version-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: #7dd3fc;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .release-notes-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 18px;
+    }
+
+    .release-notes-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: #e2e8f0;
+      background: rgba(7, 11, 20, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 12px;
+      padding: 11px 14px;
+      line-height: 1.45;
+    }
+
+    .note-dot {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: rgba(34, 197, 94, 0.18);
+      color: #4ade80;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .jar-direct-note {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    .jar-direct-note a {
+      color: #7dd3fc;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .jar-direct-note a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 720px) {
+      .release-notes-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* Responsive */
     @media (max-width: 960px) {
       .hero-grid,
@@ -843,7 +943,7 @@
         <div>
           <div class="release-pill">
             <span class="pulse-dot"></span>
-            Latest Release v2.1.1 • Auto-Update Active
+            <span id="release-pill-text">Latest Release v2.1.2 • Auto-Update Active</span>
           </div>
           <h1>
             Master <span class="gradient-text">Steno &amp; Typing</span> Like the Real Exam
@@ -866,18 +966,21 @@
               <span class="os-badge">Windows 7 / 8 / 10 / 11</span>
             </div>
             <div class="cta-row">
-              <a class="btn-primary" href="https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.1/Steno_Typing_Skills_Setup_v2.1.1.exe">
+              <a id="download-setup-btn" class="btn-primary" href="https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.1/Steno_Typing_Skills_Setup_v2.1.1.exe">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                Download Setup v2.1.1 (.EXE)
+                <span id="setup-btn-label">Download Setup (.EXE) — v2.1.2 Ready</span>
               </a>
-              <a class="btn-secondary" href="#activate">
-                Activate 1-Year Pro (₹700)
+              <a class="btn-secondary" href="#whats-new">
+                What's New in v2.1.2
               </a>
             </div>
             <div class="download-sub">
               <span>&#10004; Built-in Java Runtime</span>
               <span>&#10004; Kruti Dev &amp; Mangal Built-in</span>
               <span>&#10004; Offline + Online Sync</span>
+            </div>
+            <div class="jar-direct-note">
+              Existing v2.1.1 users get v2.1.2 automatically via <strong>Check Update</strong> (or download <a id="download-jar-link" href="https://github.com/developer-sgnr-raj/steno-typing-skills/releases/download/v2.1.2/Steno.jar">Steno.jar v2.1.2</a> directly).
             </div>
           </div>
         </div>
@@ -911,6 +1014,24 @@
       <div class="trust-item">
         <strong>₹700 / 1 Year</strong>
         <span>Full Access + Free Auto-Updates</span>
+      </div>
+    </section>
+
+    <!-- Latest Version Update Details -->
+    <section class="release-notes-section" id="whats-new">
+      <div class="release-notes-card">
+        <div class="release-notes-head">
+          <div>
+            <h2>Latest Update Details &amp; Release Notes</h2>
+          </div>
+          <span class="version-chip" id="whats-new-badge">Latest Release: v2.1.2</span>
+        </div>
+        <ul class="release-notes-list" id="release-notes-list">
+          <li><span class="note-dot">&#10003;</span><span><strong>Copy Protection:</strong> Passage content cannot be copied (Ctrl+C / Ctrl+X / Drag blocked across all modules &amp; live tests).</span></li>
+          <li><span class="note-dot">&#10003;</span><span><strong>Custom Matter Edit &amp; Paste:</strong> Edit existing passages or clear old text &amp; paste new content (Ctrl+V / Right-Click Paste) in all 4 modules.</span></li>
+          <li><span class="note-dot">&#10003;</span><span><strong>Hindi Typing Editor Upgrade:</strong> Fixed Hindi Typing preview box so custom text editing, font switching &amp; email text sanitization work smoothly.</span></li>
+          <li><span class="note-dot">&#10003;</span><span><strong>Speed, Caching &amp; Full Screen:</strong> Fast Mangal (Remington Gail &amp; Inscript), cache-first loading &amp; Borderless Full Screen mode.</span></li>
+        </ul>
       </div>
     </section>
 
@@ -1071,14 +1192,74 @@
 
   <footer>
     <div class="container">
-      <div><strong>Steno Typing Skills v2.1.1</strong> &bull; Guided by <strong>Ramesh Chouhan Sir (Sriganganagar)</strong></div>
+      <div><strong id="footer-version-text">Steno Typing Skills v2.1.2</strong> &bull; Guided by <strong>Ramesh Chouhan Sir (Sriganganagar)</strong></div>
       <div class="footer-links">
         <a href="tel:+918107372495">Call: +91-8107372495</a>
         <a href="https://wa.me/918107372495" target="_blank" rel="noopener">WhatsApp Support</a>
-        <a href="#download">Download v2.1.1</a>
+        <a id="footer-download-link" href="#download">Download v2.1.2</a>
+        <a href="#whats-new">Release Notes</a>
         <a href="#activate">Payment QR (₹700)</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function syncLatestReleaseInfo() {
+      fetch('./version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data || !data.latest_version) return;
+          var ver = String(data.latest_version).trim();
+          var vTag = 'v' + ver;
+          document.title = 'Steno Typing Skills ' + vTag + ' — Official Download & Activation | Chouhan Sir';
+
+          var pill = document.getElementById('release-pill-text');
+          if (pill) pill.textContent = 'Latest Release ' + vTag + ' • Auto-Update Active';
+
+          var badge = document.getElementById('whats-new-badge');
+          if (badge) badge.textContent = 'Latest Release: ' + vTag;
+
+          var setupLabel = document.getElementById('setup-btn-label');
+          if (setupLabel) setupLabel.textContent = 'Download Setup (.EXE) — ' + vTag + ' Ready';
+
+          var setupBtn = document.getElementById('download-setup-btn');
+          if (setupBtn && data.installer_url) setupBtn.setAttribute('href', data.installer_url);
+
+          var jarLink = document.getElementById('download-jar-link');
+          if (jarLink && data.download_url) {
+            jarLink.setAttribute('href', data.download_url);
+            jarLink.textContent = 'Steno.jar ' + vTag;
+          }
+
+          var footVer = document.getElementById('footer-version-text');
+          if (footVer) footVer.textContent = 'Steno Typing Skills ' + vTag;
+
+          var footDl = document.getElementById('footer-download-link');
+          if (footDl) footDl.textContent = 'Download ' + vTag;
+
+          if (data.notes) {
+            var lines = String(data.notes).split('\n')
+              .map(function (l) { return l.replace(/^[-\s•]+/, '').trim(); })
+              .filter(function (l, idx) { return l.length > 0 && !(idx === 0 && /^steno typing skills/i.test(l)); });
+            var listEl = document.getElementById('release-notes-list');
+            if (listEl && lines.length > 0) {
+              listEl.textContent = '';
+              lines.forEach(function (line) {
+                var li = document.createElement('li');
+                var dot = document.createElement('span');
+                dot.className = 'note-dot';
+                dot.textContent = '\u2713';
+                var txt = document.createElement('span');
+                txt.textContent = line;
+                li.appendChild(dot);
+                li.appendChild(txt);
+                listEl.appendChild(li);
+              });
+            }
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
 </body>
 </html>
